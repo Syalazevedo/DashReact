@@ -1,0 +1,16 @@
+.botao {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 120%;
+  color: #2407a3;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: pink;
+  margin: auto;
+}
+
+.botao:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}

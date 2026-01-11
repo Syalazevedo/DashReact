@@ -1,0 +1,21 @@
+body {
+  margin: 0px;
+}
+header {
+  margin: 0px;
+  background-color: #06151a;
+  padding: 32 px;
+  display: flex;
+  justify-content: center;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+}
+
+section img {
+  max-width: 90%;
+}
+
+
